@@ -14,6 +14,8 @@ async function api(path) {
   return response.json();
 }
 const selected = [
+  { name: 'ancestors-coop', title: 'НОВОЕ / КООПЕРАТИВ', description: 'Общий клан в Ancestors для четырёх игроков. Экспериментальная сборка для технических испытаний.' },
+  { name: 'enshrouded-center', title: 'НОВОЕ / ИНСТРУМЕНТЫ', description: 'Локальный центр Enshrouded для Windows: мастерская, рыбалка, сервер и подключение модулей.' },
   { name: 'helltaker-lilith', title: 'ИСТОРИЯ / 01', description: 'Лилит в Helltaker: свой персонаж, танцевальная анимация и русская история.' },
   { name: 'DonationAlertsPluginUE5', title: 'ИНСТРУМЕНТ / 02', description: 'События трансляции становятся игровыми действиями через подсистемы Unreal Engine и Blueprint.' },
   { name: 'vovka-pet', title: 'ПЕРСОНАЖ / 03', description: 'Вовка — анимированный питомец Codex. Движения и эмоции собраны в готовый пакет.' },
