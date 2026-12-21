@@ -19,7 +19,7 @@ const selected = [
   { name: 'helltaker-lilith', title: 'ИСТОРИЯ / 01', description: 'Лилит в Helltaker: свой персонаж, танцевальная анимация и русская история.' },
   { name: 'DonationAlertsPluginUE5', title: 'ИНСТРУМЕНТ / 02', description: 'События трансляции становятся игровыми действиями через подсистемы Unreal Engine и Blueprint.' },
   { name: 'vovka-pet', title: 'ПЕРСОНАЖ / 03', description: 'Вовка — анимированный питомец Codex. Движения и эмоции собраны в готовый пакет.' },
-  { name: 'litsedey', title: 'АНИМАЦИЯ / 04', description: 'Лицедей 0.7.0: редактор 2D-персонажей для анимации и VTuber-эфиров. Мимика, физика, MCP и вывод в OBS.' },
+  { name: 'litsedey', title: 'АНИМАЦИЯ / 04', description: 'Лицедей 0.8.0 — редактор 2D-персонажей. Настрой мимику и физику, запиши движения и выведи аватар в OBS.' },
 ];
 const repos = [];
 for (let page = 1; ; page++) {
